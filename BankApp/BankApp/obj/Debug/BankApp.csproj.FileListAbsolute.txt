@@ -1,0 +1,9 @@
+C:\Users\w9\source\repos\BankApp\BankApp\bin\Debug\BankApp.exe.config
+C:\Users\w9\source\repos\BankApp\BankApp\bin\Debug\BankApp.exe
+C:\Users\w9\source\repos\BankApp\BankApp\bin\Debug\BankApp.pdb
+C:\Users\w9\source\repos\BankApp\BankApp\obj\Debug\BankApp.csproj.AssemblyReference.cache
+C:\Users\w9\source\repos\BankApp\BankApp\obj\Debug\BankApp.Properties.Resources.resources
+C:\Users\w9\source\repos\BankApp\BankApp\obj\Debug\BankApp.csproj.GenerateResource.cache
+C:\Users\w9\source\repos\BankApp\BankApp\obj\Debug\BankApp.csproj.CoreCompileInputs.cache
+C:\Users\w9\source\repos\BankApp\BankApp\obj\Debug\BankApp.exe
+C:\Users\w9\source\repos\BankApp\BankApp\obj\Debug\BankApp.pdb
